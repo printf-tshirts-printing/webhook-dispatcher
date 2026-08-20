@@ -1,0 +1,10 @@
+{
+  "name": "@printf/webhook-dispatcher",
+  "version": "1.9.0",
+  "private": true,
+  "description": "Delivers order.* events to customer endpoints, with retries",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "tsx watch src/index.ts", "test": "vitest run", "lint": "eslint src" },
+  "dependencies": { "fastify": "^4.26.2", "zod": "^3.22.4" },
+  "devDependencies": { "tsx": "^4.7.1", "typescript": "^5.4.3", "vitest": "^1.4.0" }
+}
